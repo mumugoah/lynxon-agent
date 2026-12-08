@@ -1,0 +1,3 @@
+- insert:
+    - id: lynxon-ui
+      name: '@local/lynxon-ui'
