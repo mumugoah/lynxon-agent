@@ -1,0 +1,6 @@
+# Lynxon 自有品牌（ui-brand-official README「替换品牌」：不组合官方品牌包，改由自有包占据品牌插槽）。
+- id: ui-brand-official
+  disabled: true
+- insert:
+    - id: lynxon-ui
+      name: '@local/lynxon-ui'

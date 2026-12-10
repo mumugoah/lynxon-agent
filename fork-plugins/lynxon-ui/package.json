@@ -1,0 +1,29 @@
+{
+  "name": "@local/lynxon-ui",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lynxon 品牌外观：首屏与侧栏换成猞猁标志与 LYNXON 字标，去掉 DeepSeek 鲸鱼、首屏标题与首页鲸鱼背景。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}
